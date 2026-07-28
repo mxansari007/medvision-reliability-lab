@@ -1,0 +1,56 @@
+{
+  "dataset": {
+    "train_count": 18000,
+    "validation_count": 5000,
+    "external_centre_test_count": 7180
+  },
+  "feature_count": 134,
+  "variants": {
+    "unweighted": {
+      "temperature": 1.0373174887079686,
+      "external_centre_test": {
+        "accuracy": 0.7979108635097493,
+        "balanced_accuracy": 0.7179364507417514,
+        "macro_f1": 0.7115926464260103,
+        "negative_log_likelihood": 1.1186070678261983,
+        "brier_score": 0.31120857018323544,
+        "ece": 0.053425310542474076,
+        "cancer_associated_stroma_recall": 0.24228028503562946,
+        "debris_recall": 0.26548672566371684
+      },
+      "selective_at_confidence_0_8": {
+        "coverage": 0.61016713091922,
+        "selective_accuracy": 0.9029901848892947
+      },
+      "stress_accuracy": {
+        "contrast_reduced": 0.7055710306406685,
+        "brightness_plus": 0.49220055710306404,
+        "box_blur": 0.37771587743732593,
+        "gaussian_noise": 0.36406685236768804
+      }
+    },
+    "class_weight_balanced": {
+      "temperature": 1.0724661331968353,
+      "external_centre_test": {
+        "accuracy": 0.78983286908078,
+        "balanced_accuracy": 0.7144515948704576,
+        "macro_f1": 0.7072509069277607,
+        "negative_log_likelihood": 1.09759683255167,
+        "brier_score": 0.3184035711343814,
+        "ece": 0.051149371720863035,
+        "cancer_associated_stroma_recall": 0.29691211401425177,
+        "debris_recall": 0.26253687315634217
+      },
+      "selective_at_confidence_0_8": {
+        "coverage": 0.5973537604456824,
+        "selective_accuracy": 0.9044066215901142
+      },
+      "stress_accuracy": {
+        "contrast_reduced": 0.7107242339832869,
+        "brightness_plus": 0.5020891364902507,
+        "box_blur": 0.383983286908078,
+        "gaussian_noise": 0.3733983286908078
+      }
+    }
+  }
+}

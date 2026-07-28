@@ -1,0 +1,15 @@
+seed = 17
+train_limit = 18000
+validation_limit = 5000
+test_limit = 7180
+grid_size = 4
+max_iterations = 350
+regularization_c = 1.0
+calibration_grid_size = 160
+ece_bins = 15
+clusters = 5
+
+[stress]
+brightness_delta = 0.12
+contrast_factor = 0.70
+noise_sigma = 0.08

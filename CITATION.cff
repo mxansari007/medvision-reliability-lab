@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, cite it and the MedMNIST and PathMNIST source datasets."
+title: "MedVision Reliability Lab"
+type: software
+version: 0.1.0
+date-released: 2026-07-29
+authors:
+  - family-names: Ansari
+    given-names: Maaz
+license: MIT
+repository-code: "https://github.com/mxansari007/medvision-reliability-lab"
+keywords:
+  - medical imaging
+  - trustworthy machine learning
+  - probability calibration
+  - class imbalance
+  - PathMNIST
+references:
+  - type: article
+    title: "MedMNIST v2 - A large-scale lightweight benchmark for 2D and 3D biomedical image classification"
+    authors:
+      - family-names: Yang
+        given-names: Jiancheng
+      - family-names: Shi
+        given-names: Rui
+      - family-names: Wei
+        given-names: Donglai
+    year: 2023
+    journal:
+      name: "Scientific Data"

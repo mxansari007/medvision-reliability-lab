@@ -1,0 +1,29 @@
+{
+  "config": {
+    "brightness_delta": 0.12,
+    "calibration_grid_size": 160,
+    "clusters": 5,
+    "contrast_factor": 0.7,
+    "ece_bins": 15,
+    "grid_size": 4,
+    "max_iterations": 350,
+    "noise_sigma": 0.08,
+    "regularization_c": 1.0,
+    "seed": 17,
+    "test_limit": 7180,
+    "train_limit": 18000,
+    "validation_limit": 5000
+  },
+  "created_at_utc": "2026-07-28T20:11:09.652956+00:00",
+  "dataset_role": "PathMNIST train/validation use NCT-CRC-HE-100K; the official test split is CRC-VAL-HE-7K from a different clinical centre.",
+  "input": {
+    "sha256": "81823f52dc622e69db2db4c72f8e8e617938dd6864d3c1f23d4e49724a28ea72",
+    "official_md5": "a8b06965200029087d5bd730944a56c1"
+  },
+  "packages": {
+    "numpy": "2.5.1",
+    "scikit-learn": "1.9.0"
+  },
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.12.13"
+}
